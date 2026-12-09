@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020202">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="shortcut icon" href="../favicon.ico">
+  <link href="../style.css" rel="stylesheet" type="text/css">
+  <link href="../doodle-page.css" rel="stylesheet" type="text/css">
+  <script src="../script.js" defer></script>
+  <script src="../doodle-page.js" defer></script>
+  <meta name="description" content="Leave an anonymous drawing on the community wall.">
+  <title>Doodle Corner | Catte</title>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="site-shell" id="top">
+    <header class="site-header">
+      <div class="header-top">
+        <a class="wordmark" href="index.html">CATTE<span class="wordmark-mark">✳</span></a>
+        <div class="header-tools">
+          <span class="header-note">A LITTLE CORNER OF THE INTERNET</span>
+          <nav class="language-switch" aria-label="Language">
+            <a href="../doodles.html" lang="pt-BR">PT</a>
+            <span aria-hidden="true">/</span>
+            <a href="doodles.html" lang="en" aria-current="page">EN</a>
+          </nav>
+        </div>
+      </div>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="interests.html">Interests</a>
+        <a href="games.html">Games</a>
+        <a href="notes.html">Notes</a>
+        <a href="boundaries.html">Boundaries</a>
+        <a href="socials.html">Socials</a>
+        <a href="honorable-mentions.html">Honorable mentions</a>
+      </nav>
+    </header>
+
+    <main id="main-content" class="doodle-page">
+      <section class="doodle-intro">
+        <p class="doodle-kicker">✳ A COMMUNITY WALL MADE BY WHOEVER STOPS BY ✳</p>
+        <h1>The Doodle <em>Corner.</em></h1>
+        <p class="doodle-lead">Leave a drawing, a weird little creature, a heart, or anything else. No need to write your name.</p>
+      </section>
+
+      <section class="doodle-workbench" aria-label="Drawing area">
+        <div class="doodle-canvas-wrap">
+          <canvas id="doodle-canvas" width="960" height="540" aria-label="Blank drawing area. Use a mouse, touch, or stylus."></canvas>
+        </div>
+        <div class="doodle-tools">
+          <div class="doodle-tool-group">
+            <span class="doodle-tool-label">COLOR</span>
+            <div class="doodle-colors" aria-label="Choose a color">
+              <button class="doodle-color" type="button" style="background:#172329" data-doodle-color="#172329" aria-label="Dark blue grey" aria-pressed="true"></button>
+              <button class="doodle-color" type="button" style="background:#5b63ff" data-doodle-color="#5b63ff" aria-label="Blue" aria-pressed="false"></button>
+              <button class="doodle-color" type="button" style="background:#9157d7" data-doodle-color="#9157d7" aria-label="Purple" aria-pressed="false"></button>
+              <button class="doodle-color" type="button" style="background:#ff6384" data-doodle-color="#ff6384" aria-label="Pink" aria-pressed="false"></button>
+              <button class="doodle-color" type="button" style="background:#f6a93b" data-doodle-color="#f6a93b" aria-label="Orange" aria-pressed="false"></button>
+              <button class="doodle-color" type="button" style="background:#45b995" data-doodle-color="#45b995" aria-label="Green" aria-pressed="false"></button>
+              <button class="doodle-color doodle-color--eraser" type="button" data-doodle-color="#ffffff" aria-label="Eraser" aria-pressed="false"></button>
+            </div>
+          </div>
+          <label class="doodle-size-control" for="doodle-size"><span class="doodle-tool-label">BRUSH</span><input id="doodle-size" type="range" min="4" max="30" step="2" value="10"><span>↔</span></label>
+          <div class="doodle-tool-group">
+            <button class="doodle-button" id="doodle-undo" type="button" disabled>↶ Undo</button>
+            <button class="doodle-button" id="doodle-clear" type="button" disabled>Clear</button>
+          </div>
+        </div>
+        <div class="doodle-actions">
+          <p class="doodle-actions-note">Submissions are anonymous and stay private until approved. Please keep it friendly. ✳</p>
+          <button class="doodle-button doodle-button--submit" id="doodle-submit" type="button">Send for review ↗</button>
+        </div>
+        <p class="doodle-status" id="doodle-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="doodle-gallery" aria-labelledby="doodle-gallery-title">
+        <div class="doodle-gallery-heading">
+          <div><p class="doodle-kicker">✳ THE COMMUNITY WALL</p><h2 id="doodle-gallery-title">Approved doodles</h2></div>
+          <p>MADE BY VISITORS · WITH CARE</p>
+        </div>
+        <div class="doodle-gallery-grid" id="doodle-gallery" aria-live="polite"></div>
+      </section>
+
+      <div class="doodle-back"><a href="index.html">← BACK TO THE SITE</a></div>
+    </main>
+
+    <footer class="site-footer">
+      <div><strong>CATTE</strong><span>THANKS FOR LEAVING A LITTLE PIECE OF YOURSELF HERE.</span></div>
+      <a href="#top">BACK TO TOP ↑</a>
+    </footer>
+  </div>
+</body>
+</html>
