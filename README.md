@@ -1,28 +1,46 @@
-# CATTE — personal website
+# CATTE
 
-A bilingual personal website in Portuguese and English, published with GitHub Pages.
+**A personal website by Catte / WiFi68.**  
+**This repository is for the owner's use only. It is not a template, starter kit, or open-source project.**
 
-## Project structure
+> [!IMPORTANT]
+> ## PLEASE DO NOT TOUCH THIS PROJECT.
+>
+> Do not fork, copy, modify, adapt, redistribute, mirror, republish, or reuse this website or any part of it without **explicit prior written permission from Catte / WiFi68**.
+>
+> Do not submit pull requests, commit changes, or propose edits to the site's content, design, code, translations, or assets. **Contributions are not accepted.** This repository exists only to maintain and publish the owner's personal website.
 
-- `index.html` and the Portuguese page files live in the repository root.
-- `en/` contains the English version of each page.
-- `style.css` is the shared stylesheet for both languages.
-- `script.js` contains the slideshow, scroll reveals, navigation helpers, and small interactive effects.
-- `spectre-sky.png` is used as the texture for the Forsaken text effect.
+## About
 
-## Publish with GitHub Pages
+CATTE is a personal corner of the internet for its owner's profile, interests, notes, boundaries, social links, and other personal content. The website is available in Portuguese and English.
 
-1. Keep the repository named `YOUR-USERNAME.github.io`.
-2. Upload the contents of this folder to the repository root (not the enclosing folder).
-3. Make sure the `en/` folder is uploaded alongside `index.html`.
-4. In **Settings → Pages**, choose **Deploy from a branch**, `main`, and `/(root)`.
-5. Visit `https://YOUR-USERNAME.github.io/` after the Pages deployment finishes.
+- **Website:** <https://wifi68.github.io/>
+- **English version:** <https://wifi68.github.io/en/index.html>
+- **Repository:** <https://github.com/WiFi68/WiFi68.github.io>
 
-The English homepage is `https://YOUR-USERNAME.github.io/en/index.html`.
+## Project contents
 
-## Notes
+- The Portuguese homepage and pages are in the repository root.
+- `en/` contains the English pages.
+- `style.css` contains the shared styles.
+- `script.js` contains the site's interactive behavior.
+- Image, icon, font, and other asset files support the website's appearance and functionality.
+- `LOCATION-BACKGROUNDS.txt` records notes and credits for the location imagery.
 
-- The site is static HTML, CSS, and JavaScript; it does not require a build step.
-- The visual system uses the existing dark teal / crystal-facility identity, with Space Grotesk and IBM Plex Mono loaded from Google Fonts (system fallbacks remain in place).
-- Scroll and hover effects respect the visitor's reduced-motion preference.
-- The homepage slideshow images are hosted by their original third-party sources; see `LOCATION-BACKGROUNDS.txt` for credits and details.
+## Ownership and permissions
+
+The original writing, page content, code, visual design, and original assets created for CATTE are reserved to **Catte / WiFi68**. All rights are reserved unless the owner gives separate, explicit written permission.
+
+No open-source license or reuse permission is granted by making this repository publicly viewable. Viewing the website or repository does not grant permission to copy, fork, modify, redistribute, or publish a derivative version.
+
+Some third-party images, fonts, tools, and other materials may appear on the site. Those materials remain the property of their respective rights holders and are subject to their own terms. Their presence here does not grant permission to reuse them. Refer to `LOCATION-BACKGROUNDS.txt` for the site's location-image notes and credits.
+
+## Technical notes
+
+CATTE is a static website built with HTML, CSS, and JavaScript and published through GitHub Pages. It does not require a server-side application or a build step.
+
+The repository is maintained by the owner. Deployment and maintenance changes are handled by Catte / WiFi68 only.
+
+---
+
+**CATTE is personal. Please respect the boundary and leave the project untouched.**
