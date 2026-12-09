@@ -1,4 +1,4 @@
-# CATTE
+# Dusky
 
 **A personal website by Catte / WiFi68.**  
 **This repository is for the owner's use only. It is not a template, starter kit, or open-source project.**
@@ -12,7 +12,7 @@
 
 ## About
 
-CATTE is a personal corner of the internet for its owner's profile, interests, notes, boundaries, social links, and other personal content. The website is available in Portuguese and English.
+Dusky is a personal corner of the internet for its owner's profile, interests, notes, boundaries, social links, and other personal content. The website is available in Portuguese and English.
 
 - **Website:** <https://wifi68.github.io/>
 - **English version:** <https://wifi68.github.io/en/index.html>
@@ -30,7 +30,7 @@ CATTE is a personal corner of the internet for its owner's profile, interests, n
 
 ## Ownership and permissions
 
-The original writing, page content, code, visual design, and original assets created for CATTE are reserved to **Catte / WiFi68**. All rights are reserved unless the owner gives separate, explicit written permission.
+The original writing, page content, code, visual design, and original assets created for Dusky are reserved to **Catte / WiFi68**. All rights are reserved unless the owner gives separate, explicit written permission.
 
 No open-source license or reuse permission is granted by making this repository publicly viewable. Viewing the website or repository does not grant permission to copy, fork, modify, redistribute, or publish a derivative version.
 
@@ -38,17 +38,17 @@ Some third-party images, fonts, tools, and other materials may appear on the sit
 
 ## Technical notes
 
-CATTE is a static website built with HTML, CSS, and JavaScript and published through GitHub Pages. It does not require a server-side application or a build step.
+Dusky is a static website built with HTML, CSS, and JavaScript and published through GitHub Pages. The public pages are static HTML, CSS, and JavaScript hosted on GitHub Pages. Anonymous doodle submissions and moderation use a Cloudflare Worker backed by D1.
 
 The primary typeface is the locally hosted Accanthis ADF Std family in `fonts/`; technical labels use a system monospace stack. The repository is maintained by the owner. Deployment and maintenance changes are handled by Catte / WiFi68 only.
 
 ---
 
-**CATTE is personal. Please respect the boundary and leave the project untouched.**
+**Dusky is personal. Please respect the boundary and leave the project untouched.**
 
 
 ## Visual direction
 
-CATTE is a personal website, not a fictional facility interface or a reusable template. Its visual identity uses the Indigo Velvet (`#471B71`), Deep Lilac (`#7D53AC`), Onyx (`#0F0F0F`), and near-black (`#020202`) palette. Accanthis ADF Std is the site's signature typeface. The purple conehead motif is a small visual nod to the owner's Roblox avatar.
+Dusky is a personal website, not a fictional facility interface or a reusable template. Its visual identity uses the Indigo Velvet (`#471B71`), Deep Lilac (`#7D53AC`), Onyx (`#0F0F0F`), and near-black (`#020202`) palette. Accanthis ADF Std is the site's signature typeface. The purple conehead motif is a small visual nod to the owner's Roblox avatar.
 
-The home page loads the owner’s current Roblox avatar through the existing Cloudflare Worker (`/roblox/3963165572`). If the lookup or image fails, the page displays the built-in purple-cone illustration instead.
+The home page loads the owner's current Roblox avatar through the existing Cloudflare Worker (`/roblox/3963165572`). If the lookup or image fails, the page displays the built-in purple-cone illustration instead.
