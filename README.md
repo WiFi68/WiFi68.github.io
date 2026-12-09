@@ -38,7 +38,7 @@ Some third-party images, fonts, tools, and other materials may appear on the sit
 
 ## Technical notes
 
-Dusky is a static website built with HTML, CSS, and JavaScript and published through GitHub Pages. The public pages are static HTML, CSS, and JavaScript hosted on GitHub Pages. Anonymous doodle submissions and moderation use a Cloudflare Worker backed by D1.
+Dusky's public pages are static HTML, CSS, and JavaScript hosted on GitHub Pages. Anonymous doodle submissions and moderation use a Cloudflare Worker backed by D1. No build step is required.
 
 The primary typeface is the locally hosted Accanthis ADF Std family in `fonts/`; technical labels use a system monospace stack. The repository is maintained by the owner. Deployment and maintenance changes are handled by Catte / WiFi68 only.
 
