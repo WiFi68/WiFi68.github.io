@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#020202">
+  <link href="style.css" rel="stylesheet" type="text/css">
+  <link href="doodles-admin.css" rel="stylesheet" type="text/css">
+  <script src="doodles-admin.js" defer></script>
+  <title>Doodle moderation | Private</title>
+</head>
+<body>
+  <main class="doodle-admin">
+    <header class="admin-header">
+      <p class="admin-kicker">PRIVATE TOOL · NOT LINKED FROM THE PUBLIC SITE</p>
+      <h1>Doodle <em>moderation.</em></h1>
+      <p>Review anonymous submissions before they appear on the public community wall.</p>
+    </header>
+
+    <section class="admin-login" aria-labelledby="admin-login-title">
+      <h2 id="admin-login-title">Admin access</h2>
+      <label for="admin-token">Worker admin token</label>
+      <div class="admin-token-row">
+        <input id="admin-token" type="password" autocomplete="off" spellcheck="false" placeholder="Paste the DOODLE_ADMIN_TOKEN value">
+        <button id="admin-load" type="button">Open queue</button>
+      </div>
+      <p id="admin-status" role="status" aria-live="polite">The token stays in this page's memory and is not saved in browser storage.</p>
+    </section>
+
+    <section class="admin-queue" aria-labelledby="admin-queue-title">
+      <div class="admin-queue-heading">
+        <h2 id="admin-queue-title">Pending drawings</h2>
+        <button id="admin-refresh" type="button" disabled>Refresh</button>
+      </div>
+      <div id="admin-drawings" class="admin-drawings">
+        <p class="admin-empty">Enter your token to load the private review queue.</p>
+      </div>
+    </section>
+    <p class="admin-footer"><a href="index.html">← Back to site</a></p>
+  </main>
+</body>
+</html>
