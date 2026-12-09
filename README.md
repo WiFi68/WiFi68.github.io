@@ -1,12 +1,12 @@
 # Dusky
 
-**A personal website by Catte / WiFi68.**  
+**A personal website by Dusky / WiFi68.**  
 **This repository is for the owner's use only. It is not a template, starter kit, or open-source project.**
 
 > [!IMPORTANT]
 > ## PLEASE DO NOT TOUCH THIS PROJECT.
 >
-> Do not fork, copy, modify, adapt, redistribute, mirror, republish, or reuse this website or any part of it without **explicit prior written permission from Catte / WiFi68**.
+> Do not fork, copy, modify, adapt, redistribute, mirror, republish, or reuse this website or any part of it without **explicit prior written permission from Dusky / WiFi68**.
 >
 > Do not submit pull requests, commit changes, or propose edits to the site's content, design, code, translations, or assets. **Contributions are not accepted.** This repository exists only to maintain and publish the owner's personal website.
 
@@ -30,7 +30,7 @@ Dusky is a personal corner of the internet for its owner's profile, interests, n
 
 ## Ownership and permissions
 
-The original writing, page content, code, visual design, and original assets created for Dusky are reserved to **Catte / WiFi68**. All rights are reserved unless the owner gives separate, explicit written permission.
+The original writing, page content, code, visual design, and original assets created for Dusky are reserved to **Dusky / WiFi68**. All rights are reserved unless the owner gives separate, explicit written permission.
 
 No open-source license or reuse permission is granted by making this repository publicly viewable. Viewing the website or repository does not grant permission to copy, fork, modify, redistribute, or publish a derivative version.
 
@@ -40,7 +40,7 @@ Some third-party images, fonts, tools, and other materials may appear on the sit
 
 Dusky's public pages are static HTML, CSS, and JavaScript hosted on GitHub Pages. Anonymous doodle submissions and moderation use a Cloudflare Worker backed by D1. No build step is required.
 
-The primary typeface is the locally hosted Accanthis ADF Std family in `fonts/`; technical labels use a system monospace stack. The repository is maintained by the owner. Deployment and maintenance changes are handled by Catte / WiFi68 only.
+The primary typeface is the locally hosted Accanthis ADF Std family in `fonts/`; technical labels use a system monospace stack. The repository is maintained by the owner. Deployment and maintenance changes are handled by Dusky / WiFi68 only.
 
 ---
 
