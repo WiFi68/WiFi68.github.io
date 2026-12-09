@@ -1,4 +1,4 @@
-/* CATTE local typography: Accanthis ADF Std. These files live in /fonts. */
+/* DUSKY local typography: Accanthis ADF Std. These files live in /fonts. */
 @font-face {
   font-family: "Accanthis ADF Std";
   src: url("fonts/AccanthisADFStd-Regular.otf") format("opentype");
@@ -28,7 +28,7 @@
   font-display: swap;
 }
 
-/* CATTE — Kaiju Paradise-inspired interface
+/* DUSKY — Kaiju Paradise-inspired interface
    One shared stylesheet for every Portuguese and English page. */
 
 :root {
@@ -709,7 +709,7 @@ img { max-width: 100%; }
 }
 
 /* ================================================================
-   CATTE VISUAL REFRESH — crystal-facility archive / expressive UI
+   DUSKY VISUAL REFRESH — crystal-facility archive / expressive UI
    Keeps the existing page structure, palette and content intact.
    ================================================================ */
 :root {
@@ -1055,7 +1055,7 @@ body::after {
   transition: transform .28s ease, box-shadow .28s ease;
 }
 .profile-aside::after {
-  content: "CATTE / PROFILE DATA";
+  content: "DUSKY / PROFILE DATA";
   position: absolute;
   top: 10px;
   right: 12px;
@@ -1340,7 +1340,7 @@ body::after {
 
 
 /* =====================================================================
-   CATTE — PERSONAL CORNER REDESIGN
+   DUSKY — PERSONAL CORNER REDESIGN
    Indigo Velvet / Deep Lilac / Onyx. Personal, expressive, and warm.
    ===================================================================== */
 :root {
