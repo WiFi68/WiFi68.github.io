@@ -419,3 +419,76 @@
     transition: none !important;
   }
 }
+
+
+/* CATTE personal redesign — games page, matching the Indigo Velvet palette. */
+.game-hero {
+  background:
+    radial-gradient(ellipse at 82% 40%, rgba(125,83,172,.43), transparent 34%),
+    linear-gradient(125deg, #100b15, #241432 60%, #0d0911);
+}
+.game-hero::after { border-color: rgba(196,160,235,.22); box-shadow: 0 0 0 15px rgba(125,83,172,.045), 0 0 0 34px rgba(125,83,172,.028), inset 0 0 46px rgba(125,83,172,.12); }
+.game-library-heading { border-bottom-color: rgba(173,139,207,.24); }
+.game-library-heading h2 { color: #f7f0fc; }
+.game-heading-stamp { color: rgba(215,194,232,.78); border-color: rgba(173,139,207,.24); background: rgba(15,10,20,.56); border-radius: 10px; }
+.game-grid { gap: 18px; }
+.game-card {
+  min-height: 356px;
+  background: #0f0b13;
+  border: 1px solid rgba(173,139,207,.30);
+  border-radius: 20px;
+  box-shadow: 0 14px 32px rgba(0,0,0,.34), inset 0 1px 0 rgba(255,255,255,.07);
+}
+.game-card-art { filter: saturate(.92) contrast(1.06); }
+.game-card-overlay {
+  background:
+    linear-gradient(180deg, rgba(7,4,11,.16) 0%, rgba(7,4,11,.02) 23%, rgba(7,4,11,.60) 56%, rgba(7,4,11,.97) 100%),
+    linear-gradient(90deg, rgba(25,9,38,.34), transparent 76%);
+}
+.game-card::before { background: linear-gradient(112deg, transparent 28%, rgba(219,190,244,.19) 48%, transparent 66%); }
+.game-card::after { inset: 9px; border-color: rgba(224,205,243,.19); border-radius: 13px; }
+.game-card:hover, .game-card:focus-visible {
+  color: #fff;
+  border-color: rgba(196,160,235,.78);
+  box-shadow: 0 22px 44px rgba(0,0,0,.44), 0 0 28px rgba(125,83,172,.22), inset 0 1px 0 rgba(255,255,255,.13);
+  transform: translateY(-6px) scale(1.008);
+}
+.game-card:hover .game-card-art, .game-card:focus-visible .game-card-art { filter: saturate(1.12) contrast(1.06); }
+.game-card:hover::after, .game-card:focus-visible::after { border-color: rgba(224,203,244,.52); box-shadow: inset 0 0 25px rgba(196,160,235,.08), 0 0 18px rgba(125,83,172,.11); }
+.game-card-topline { color: rgba(243,232,251,.89); }
+.game-card-topline span:last-child { color: #d1b1ef; }
+.game-card-kicker { color: #d5b8ef; text-shadow: 0 0 12px rgba(125,83,172,.36); }
+.game-card-kicker::before { background: #b990d9; box-shadow: 0 0 8px rgba(196,160,235,.45); }
+.game-card-title { color: #fcf8ff; }
+.game-card:hover .game-card-title, .game-card:focus-visible .game-card-title { color: #e3ccf7; text-shadow: 0 0 18px rgba(196,160,235,.25), 0 3px 17px rgba(0,0,0,.85); }
+.game-owner-note {
+  background: linear-gradient(100deg, rgba(10,6,14,.82), rgba(16,9,22,.58));
+  border-color: rgba(196,160,235,.25);
+  border-left-color: #a77bd0;
+  border-radius: 10px;
+}
+.game-card:hover .game-owner-note, .game-card:focus-visible .game-owner-note {
+  background: linear-gradient(100deg, rgba(10,6,14,.90), rgba(26,12,37,.72));
+  border-color: rgba(196,160,235,.48);
+  border-left-color: #d5b8ef;
+}
+.game-note-label { color: rgba(216,194,235,.82); }
+.game-note-text { color: #f7effd; }
+.game-rating-label { color: rgba(221,204,238,.82); }
+.game-stars { background: linear-gradient(90deg, #d5b8ef var(--rating), rgba(227,217,236,.32) var(--rating)); filter: drop-shadow(0 0 6px rgba(196,160,235,.24)); }
+.game-open-cue { color: #e0c8f5; border-color: rgba(196,160,235,.38); background: rgba(71,27,113,.32); border-radius: 999px; }
+.game-card:hover .game-open-cue, .game-card:focus-visible .game-open-cue { color: #fff; background: #471b71; border-color: #c4a0eb; }
+.game-card-corner { color: #e0c8f5; }
+.related-game {
+  background: linear-gradient(120deg, rgba(71,27,113,.30), rgba(15,15,15,.97));
+  border-color: rgba(173,139,207,.28);
+  border-radius: 20px;
+  box-shadow: 0 14px 32px rgba(0,0,0,.27), inset 0 1px 0 rgba(255,255,255,.04);
+}
+.related-game:hover { border-color: rgba(196,160,235,.55); box-shadow: 0 18px 38px rgba(0,0,0,.34), 0 0 25px rgba(71,27,113,.15); }
+.related-game-art-wrap { background: #100a16; }
+.related-game-art-wrap::after { background: linear-gradient(90deg, transparent 55%, rgba(12,7,17,.86)), linear-gradient(0deg, rgba(4,2,7,.34), transparent 55%); }
+.related-art-stamp { color: #f4e9fc; background: rgba(12,7,17,.76); border-color: rgba(196,160,235,.40); border-radius: 999px; }
+.related-game-copy h2 { color: #f8f2fc; }
+.related-game-copy p:not(.eyebrow) { color: #d2c5df; }
+@media (max-width: 760px) { .game-card { min-height: 330px; } }

@@ -45,3 +45,10 @@ The primary typeface is the locally hosted Accanthis ADF Std family in `fonts/`;
 ---
 
 **CATTE is personal. Please respect the boundary and leave the project untouched.**
+
+
+## Visual direction
+
+CATTE is a personal website, not a fictional facility interface or a reusable template. Its visual identity uses the Indigo Velvet (`#471B71`), Deep Lilac (`#7D53AC`), Onyx (`#0F0F0F`), and near-black (`#020202`) palette. Accanthis ADF Std is the site's signature typeface. The purple conehead motif is a small visual nod to the owner's Roblox avatar.
+
+The home page loads the owner’s current Roblox avatar through the existing Cloudflare Worker (`/roblox/3963165572`). If the lookup or image fails, the page displays the built-in purple-cone illustration instead.

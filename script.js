@@ -263,7 +263,7 @@
   }
 
   function initializeHeroPointerDepth() {
-    const hero = document.querySelector(".hero");
+    const hero = document.querySelector(".home-hero, .hero");
     if (!hero || !window.matchMedia || !window.matchMedia("(pointer: fine)").matches || reducedMotion) return;
 
     hero.addEventListener("pointermove", (event) => {
