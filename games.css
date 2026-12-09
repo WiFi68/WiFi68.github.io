@@ -1,4 +1,4 @@
-/* CATTE — Favourite Games archive page. Loaded only on jogos.html and en/games.html. */
+/* DUSKY — Favourite Games archive page. Loaded only on jogos.html and en/games.html. */
 .game-hero {
   background:
     radial-gradient(ellipse at 82% 46%, rgba(85, 226, 207, .18), transparent 28%),
@@ -421,7 +421,7 @@
 }
 
 
-/* CATTE personal redesign — games page, matching the Indigo Velvet palette. */
+/* DUSKY personal redesign — games page, matching the Indigo Velvet palette. */
 .game-hero {
   background:
     radial-gradient(ellipse at 82% 40%, rgba(125,83,172,.43), transparent 34%),
