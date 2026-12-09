@@ -127,7 +127,7 @@
     const brushPixels = Number(sizeInput.value);
     currentStroke = {
       color: selectedColor,
-      size: brushPixels / Math.max(1, Math.min(rect.width, rect.height)),
+      size: Math.min(0.15, brushPixels / Math.max(1, Math.min(rect.width, rect.height))),
       points: []
     };
     strokes.push(currentStroke);
