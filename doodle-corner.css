@@ -1,0 +1,52 @@
+/* Small, randomly tucked-away invitation to the Doodle Corner. */
+.doodle-discovery {
+  position: fixed;
+  z-index: 80;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  max-width: 190px;
+  padding: 10px 13px 10px 10px;
+  color: #eaf8f6;
+  background: rgba(10, 20, 24, .92);
+  border: 1px solid rgba(85, 226, 207, .55);
+  border-radius: 3px;
+  box-shadow: 0 9px 28px rgba(0, 0, 0, .38), 0 0 18px rgba(85, 226, 207, .09);
+  font: 10px/1.3 ui-monospace, SFMono-Regular, Consolas, monospace;
+  letter-spacing: .04em;
+  text-decoration: none;
+  backdrop-filter: blur(10px);
+  transform: rotate(var(--doodle-tilt, -2deg));
+  transition: background .18s ease, border-color .18s ease, transform .18s ease;
+}
+.doodle-discovery:hover,
+.doodle-discovery:focus-visible {
+  color: #fff;
+  background: rgba(19, 42, 44, .97);
+  border-color: #e4f46d;
+  transform: rotate(0deg) translateY(-3px);
+}
+.doodle-discovery:focus-visible { outline: 2px solid #e4f46d; outline-offset: 4px; }
+.doodle-discovery-mark {
+  display: grid;
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  color: #071311;
+  background: #55e2cf;
+  border-radius: 2px;
+  font: 21px/1 Georgia, serif;
+}
+.doodle-discovery-copy { display: grid; gap: 2px; }
+.doodle-discovery-copy strong { color: #8cf5df; font-size: 10px; font-weight: 700; }
+.doodle-discovery-copy small { color: #aabfc0; font: 9px/1.2 ui-monospace, monospace; letter-spacing: .08em; }
+@media (max-width: 600px) {
+  .doodle-discovery { max-width: 158px; padding: 8px 10px 8px 8px; gap: 7px; }
+  .doodle-discovery-mark { width: 25px; height: 25px; flex-basis: 25px; }
+  .doodle-discovery-copy strong { font-size: 9px; }
+  .doodle-discovery-copy small { font-size: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .doodle-discovery { transition: none; }
+}
