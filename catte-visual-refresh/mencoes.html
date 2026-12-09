@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Pessoas, projetos, artistas e pequenos cantinhos da internet que merecem um carinho extra.">
+  <meta name="theme-color" content="#080c0f">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link href="style.css" rel="stylesheet" type="text/css">
+  <script src="script.js" defer></script>
+  <title>Menções Honrosas | Catte</title>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+
+  <div class="site-shell" id="top">
+    <header class="site-header">
+      <div class="header-top">
+        <a class="wordmark" href="index.html">
+          CATTE<span class="wordmark-mark">✳</span>
+        </a>
+        <div class="header-tools">
+          <span class="header-note">UM PEQUENO CANTINHO DA INTERNET</span>
+          <nav class="language-switch" aria-label="Idioma">
+            <a href="mencoes.html" lang="pt-BR" aria-current="page">PT</a>
+            <span aria-hidden="true">/</span>
+            <a href="en/honorable-mentions.html" lang="en">EN</a>
+          </nav>
+        </div>
+      </div>
+
+      <nav class="primary-nav" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="interesses.html">Interesses</a>
+        <a href="notas.html">Notas</a>
+        <a href="limites.html">Limites</a>
+        <a href="redes.html">Redes sociais</a>
+        <a href="mencoes.html" aria-current="page">Menções honrosas</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero hero--plain hero--compact" aria-label="Menções honrosas">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span> UM PEQUENO CANTINHO DE APRECIAÇÃO</p>
+          <h1>Menções<br><em>honrosas.</em></h1>
+          <p class="hero-description">
+            Pessoas, projetos, artistas e pequenos cantinhos da internet
+            que merecem um carinho extra.
+          </p>
+        </div>
+        <div class="hero-caption">
+          <span>CATTE</span>
+          <span>PESSOAS E PROJETOS QUE MERECEM DESTAQUE</span>
+        </div>
+      </section>
+
+      <section class="page-intro reveal">
+        <p class="eyebrow">UM ESPAÇO PARA DEMONSTRAR APRECIAÇÃO</p>
+        <p>
+          Este pequeno mural é dedicado a destacar pessoas,
+          projetos e lugares que fizeram a diferença
+          ou que simplesmente merecem ser descobertos.
+        </p>
+      </section>
+
+      <section
+        class="link-grid mentions-grid reveal"
+        id="mentions-grid"
+        aria-label="Menções honrosas"
+        hidden>
+      </section>
+
+      <section
+        class="empty-state reveal"
+        id="mentions-empty"
+        aria-label="Menções honrosas">
+        <div class="empty-state-inner">
+          <span class="empty-state-mark" aria-hidden="true">✦ · ✧ · ✦</span>
+          <p>Nada por aqui, pessoa curiosa.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>CATTE</strong>
+        <span>OBRIGADO PELA VISITA.</span>
+      </div>
+      <a href="#top">VOLTAR AO TOPO ↑</a>
+    </footer>
+  </div>
+
+  <script>
+    /*
+      CATTE - MENÇÕES HONROSAS
+
+      Adicione um nome, URL de perfil/site público e uma observação opcional.
+      Avatares do Roblox utilizam seu Cloudflare Worker.
+      Outros sites públicos utilizam o Microlink quando há metadados disponíveis.
+      Links de perfis do Discord permanecem somente em texto.
+    */
+
+    const HONORABLE_MENTIONS = [
+      {
+        name: "[Polaris]",
+        url: "https://discord.com/users/1139246902911713360",
+        note: "pássaro"
+      },
+      {
+        name: "Cheshire",
+        url: "https://discord.com/users/752660601569804358",
+        note: "Uhhhh"
+      },
+      {
+        name: "Scout",
+        url: "https://discord.com/users/1538344994325270560",
+        note: "meu marido da aura🗣️🗣️🗣️"
+      },
+      {
+        name: "Shedletsky",
+        url: "https://www.roblox.com/users/261/profile",
+        note: "O próprio admin. 👀"
+      },
+      {
+        name: "Redacted",
+        url: "https://discord.com/users/1158022650606649366",
+        note: "haha sim"
+      }
+    ];
+
+    const mentionsGrid = document.getElementById("mentions-grid");
+    const emptyState = document.getElementById("mentions-empty");
+
+    const ROBLOX_AVATAR_WORKER =
+      "https://mute-block-ffb9.maykonvinicius351.workers.dev";
+
+    function createElement(tag, className, text) {
+      const element = document.createElement(tag);
+      if (className) element.className = className;
+      if (text !== undefined) element.textContent = text;
+      return element;
+    }
+
+    function getValidProfileURL(value) {
+      try {
+        const url = new URL(value);
+        if (url.protocol !== "https:" && url.protocol !== "http:") return null;
+        return url.href;
+      } catch {
+        return null;
+      }
+    }
+
+    function isDiscordProfileURL(profileURL) {
+      try {
+        const url = new URL(profileURL);
+        return (
+          (url.hostname === "discord.com" || url.hostname === "www.discord.com") &&
+          /^\/users\/\d+\/?$/.test(url.pathname)
+        );
+      } catch {
+        return false;
+      }
+    }
+
+    function getRobloxUserId(profileURL) {
+      try {
+        const url = new URL(profileURL);
+        const isRobloxHost =
+          url.hostname === "roblox.com" || url.hostname === "www.roblox.com";
+        if (!isRobloxHost) return null;
+        const match = url.pathname.match(/^\/users\/(\d+)\/profile\/?$/i);
+        return match ? match[1] : null;
+      } catch {
+        return null;
+      }
+    }
+
+    async function getRobloxAvatar(profileURL) {
+      const userId = getRobloxUserId(profileURL);
+      if (!userId) return null;
+
+      try {
+        const endpoint =
+          `${ROBLOX_AVATAR_WORKER}/roblox/${encodeURIComponent(userId)}`;
+        const response = await fetch(endpoint);
+        if (!response.ok) return null;
+
+        const result = await response.json();
+        if (!result || typeof result.imageUrl !== "string") return null;
+
+        const imageURL = new URL(result.imageUrl);
+        const validCDN =
+          imageURL.hostname === "rbxcdn.com" ||
+          imageURL.hostname.endsWith(".rbxcdn.com");
+
+        if (imageURL.protocol !== "https:" || !validCDN) return null;
+        return imageURL.href;
+      } catch (error) {
+        console.warn("Não foi possível obter o avatar do Roblox:", profileURL, error);
+        return null;
+      }
+    }
+
+    async function getProfileImage(profileURL) {
+      if (getRobloxUserId(profileURL)) {
+        return await getRobloxAvatar(profileURL);
+      }
+
+      const apiURL = new URL("https://api.microlink.io/");
+      apiURL.searchParams.set("url", profileURL);
+      apiURL.searchParams.set("filter", "image.url,logo.url");
+
+      try {
+        const response = await fetch(apiURL);
+        if (!response.ok) return null;
+
+        const result = await response.json();
+        if (result.status !== "success") return null;
+
+        const image = result.data?.image?.url || result.data?.logo?.url || null;
+        if (!image) return null;
+
+        const imageURL = new URL(image);
+        if (imageURL.protocol !== "https:" && imageURL.protocol !== "http:") return null;
+        return imageURL.href;
+      } catch (error) {
+        console.warn("Não foi possível obter a imagem do perfil:", profileURL, error);
+        return null;
+      }
+    }
+
+    async function createMentionCard(mention, index) {
+      const profileURL = getValidProfileURL(mention.url);
+      if (!profileURL) {
+        console.warn("URL inválida em uma menção honrosa:", mention.url);
+        return;
+      }
+
+      const isDiscord = isDiscordProfileURL(profileURL);
+      const card = createElement("a", "link-card mention-card");
+      card.href = profileURL;
+      card.target = "_blank";
+      card.rel = "noopener noreferrer";
+
+      const number = createElement(
+        "span",
+        "card-number",
+        String(index + 1).padStart(2, "0") + " / MENÇÃO HONROSA"
+      );
+
+      const profile = createElement("div", "mention-profile");
+      let avatar = null;
+      let fallback = null;
+
+      if (!isDiscord) {
+        const avatarWrap = createElement("div", "mention-avatar-wrap");
+        fallback = createElement(
+          "span",
+          "mention-avatar-fallback",
+          mention.name.trim().charAt(0).toUpperCase()
+        );
+        fallback.setAttribute("aria-hidden", "true");
+
+        avatar = createElement("img", "mention-avatar");
+        avatar.alt = "Foto de perfil de " + mention.name;
+        // Mantém a imagem no layout durante o carregamento.
+        // Ocultar uma imagem lazy-loaded até seu próprio evento load
+        // pode impedir que o navegador a carregue.
+        avatar.loading = "eager";
+        avatar.decoding = "async";
+        avatar.hidden = false;
+        avatar.style.visibility = "hidden";
+
+        avatar.addEventListener("load", () => {
+          avatar.style.visibility = "visible";
+          fallback.hidden = true;
+        });
+
+        avatar.addEventListener("error", () => {
+          avatar.style.visibility = "hidden";
+          fallback.hidden = false;
+        });
+
+        avatarWrap.append(avatar, fallback);
+        profile.appendChild(avatarWrap);
+      }
+
+      const info = createElement("div", "mention-info");
+      const name = createElement("h2", "", mention.name);
+      info.appendChild(name);
+      profile.appendChild(info);
+
+      const note = mention.note
+        ? createElement("p", "mention-note", mention.note)
+        : null;
+
+      const arrow = createElement("span", "card-arrow", "↗");
+      arrow.setAttribute("aria-hidden", "true");
+
+      card.append(number, profile);
+      if (note) card.appendChild(note);
+      card.appendChild(arrow);
+      mentionsGrid.appendChild(card);
+
+      if (!isDiscord && avatar) {
+        const imageURL = await getProfileImage(profileURL);
+        if (imageURL) avatar.src = imageURL;
+      }
+    }
+
+    async function initializeHonorableMentions() {
+      const validMentions = HONORABLE_MENTIONS.filter(mention =>
+        mention &&
+        typeof mention.name === "string" &&
+        mention.name.trim() &&
+        typeof mention.url === "string"
+      );
+
+      if (validMentions.length === 0) {
+        emptyState.hidden = false;
+        mentionsGrid.hidden = true;
+        return;
+      }
+
+      emptyState.hidden = true;
+      mentionsGrid.hidden = false;
+
+      await Promise.all(
+        validMentions.map((mention, index) => createMentionCard(mention, index))
+      );
+    }
+
+    initializeHonorableMentions();
+  </script>
+</body>
+</html>
