@@ -1,3 +1,33 @@
+/* CATTE local typography: Accanthis ADF Std. These files live in /fonts. */
+@font-face {
+  font-family: "Accanthis ADF Std";
+  src: url("fonts/AccanthisADFStd-Regular.otf") format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Accanthis ADF Std";
+  src: url("fonts/AccanthisADFStd-Bold.otf") format("opentype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Accanthis ADF Std";
+  src: url("fonts/AccanthisADFStd-Italic.otf") format("opentype");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Accanthis ADF Std";
+  src: url("fonts/AccanthisADFStd-BoldItalic.otf") format("opentype");
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
+
 /* CATTE — Kaiju Paradise-inspired interface
    One shared stylesheet for every Portuguese and English page. */
 
@@ -18,7 +48,7 @@
   --lime: #e4f46d;
   --panel-light: #e8eeee;
   --panel-ink: #142025;
-  --font-body: "Trebuchet MS", Arial, Helvetica, sans-serif;
+  --font-body: "Accanthis ADF Std", "Palatino Linotype", "Book Antiqua", Georgia, serif;
   --font-ui: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
   --content-width: 1120px;
   --radius: 3px;
@@ -319,7 +349,7 @@ img { max-width: 100%; }
   right: clamp(24px, 8vw, 100px);
   top: 50%;
   color: rgba(86, 229, 208, .10);
-  font: 220px/1 Arial, sans-serif;
+  font: 220px/1 var(--font-body);
   transform: translateY(-55%);
   pointer-events: none;
 }
@@ -683,8 +713,8 @@ img { max-width: 100%; }
    Keeps the existing page structure, palette and content intact.
    ================================================================ */
 :root {
-  --font-body: "Space Grotesk", "Trebuchet MS", Arial, sans-serif;
-  --font-ui: "IBM Plex Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+  --font-body: "Accanthis ADF Std", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-ui: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
   --glow-teal: 0 0 18px rgba(85, 226, 207, .22);
   --glow-lime: 0 0 18px rgba(228, 244, 109, .18);
 }
