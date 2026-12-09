@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020202">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link href="style.css" rel="stylesheet" type="text/css">
+  <link href="doodle-page.css" rel="stylesheet" type="text/css">
+  <script src="script.js" defer></script>
+  <script src="doodle-page.js" defer></script>
+  <meta name="description" content="Deixe um desenho anônimo no cantinho da comunidade.">
+  <title>Cantinho dos Rabiscos | Catte</title>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+  <div class="site-shell" id="top">
+    <header class="site-header">
+      <div class="header-top">
+        <a class="wordmark" href="index.html">CATTE<span class="wordmark-mark">✳</span></a>
+        <div class="header-tools">
+          <span class="header-note">UM PEQUENO CANTO DA INTERNET</span>
+          <nav class="language-switch" aria-label="Idioma">
+            <a href="doodles.html" lang="pt-BR" aria-current="page">PT</a>
+            <span aria-hidden="true">/</span>
+            <a href="en/doodles.html" lang="en">EN</a>
+          </nav>
+        </div>
+      </div>
+      <nav class="primary-nav" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="interesses.html">Interesses</a>
+        <a href="jogos.html">Jogos</a>
+        <a href="notas.html">Notas</a>
+        <a href="limites.html">Limites</a>
+        <a href="redes.html">Redes sociais</a>
+        <a href="mencoes.html">Menções honrosas</a>
+      </nav>
+    </header>
+
+    <main id="main-content" class="doodle-page">
+      <section class="doodle-intro">
+        <p class="doodle-kicker">✳ UM MURAL FEITO POR QUEM PASSA POR AQUI ✳</p>
+        <h1>Cantinho dos <em>rabiscos.</em></h1>
+        <p class="doodle-lead">Deixe um desenho, uma criatura esquisita, um coração ou qualquer coisinha. Não precisa escrever seu nome.</p>
+      </section>
+
+      <section class="doodle-workbench" aria-label="Área de desenho">
+        <div class="doodle-canvas-wrap">
+          <canvas id="doodle-canvas" width="960" height="540" aria-label="Área branca para desenhar com mouse, toque ou caneta"></canvas>
+        </div>
+        <div class="doodle-tools">
+          <div class="doodle-tool-group">
+            <span class="doodle-tool-label">COR</span>
+            <div class="doodle-colors" aria-label="Escolha uma cor">
+              <button class="doodle-color" type="button" style="background:#172329" data-doodle-color="#172329" aria-label="Preto azulado" aria-pressed="true"></button>
+              <button class="doodle-color" type="button" style="background:#5b63ff" data-doodle-color="#5b63ff" aria-label="Azul" aria-pressed="false"></button>
+              <button class="doodle-color" type="button" style="background:#9157d7" data-doodle-color="#9157d7" aria-label="Roxo" aria-pressed="false"></button>
+              <button class="doodle-color" type="button" style="background:#ff6384" data-doodle-color="#ff6384" aria-label="Rosa" aria-pressed="false"></button>
+              <button class="doodle-color" type="button" style="background:#f6a93b" data-doodle-color="#f6a93b" aria-label="Laranja" aria-pressed="false"></button>
+              <button class="doodle-color" type="button" style="background:#45b995" data-doodle-color="#45b995" aria-label="Verde" aria-pressed="false"></button>
+              <button class="doodle-color doodle-color--eraser" type="button" data-doodle-color="#ffffff" aria-label="Borracha" aria-pressed="false"></button>
+            </div>
+          </div>
+          <label class="doodle-size-control" for="doodle-size"><span class="doodle-tool-label">PINCEL</span><input id="doodle-size" type="range" min="4" max="30" step="2" value="10"><span>↔</span></label>
+          <div class="doodle-tool-group">
+            <button class="doodle-button" id="doodle-undo" type="button" disabled>↶ Desfazer</button>
+            <button class="doodle-button" id="doodle-clear" type="button" disabled>Limpar</button>
+          </div>
+        </div>
+        <div class="doodle-actions">
+          <p class="doodle-actions-note">Os desenhos são anônimos e ficam privados até serem aprovados. Mantenha o respeito. ✳</p>
+          <button class="doodle-button doodle-button--submit" id="doodle-submit" type="button">Enviar para revisão ↗</button>
+        </div>
+        <p class="doodle-status" id="doodle-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="doodle-gallery" aria-labelledby="doodle-gallery-title">
+        <div class="doodle-gallery-heading">
+          <div><p class="doodle-kicker">✳ MURAL DA COMUNIDADE</p><h2 id="doodle-gallery-title">Rabiscos aprovados</h2></div>
+          <p>FEITO POR VISITANTES · COM CARINHO</p>
+        </div>
+        <div class="doodle-gallery-grid" id="doodle-gallery" aria-live="polite"></div>
+      </section>
+
+      <div class="doodle-back"><a href="index.html">← VOLTAR AO SITE</a></div>
+    </main>
+
+    <footer class="site-footer">
+      <div><strong>CATTE</strong><span>OBRIGADO POR DEIXAR UM PEDACINHO SEU AQUI.</span></div>
+      <a href="#top">VOLTAR AO TOPO ↑</a>
+    </footer>
+  </div>
+</body>
+</html>
