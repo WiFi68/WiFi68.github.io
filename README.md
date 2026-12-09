@@ -40,7 +40,7 @@ Some third-party images, fonts, tools, and other materials may appear on the sit
 
 CATTE is a static website built with HTML, CSS, and JavaScript and published through GitHub Pages. It does not require a server-side application or a build step.
 
-The repository is maintained by the owner. Deployment and maintenance changes are handled by Catte / WiFi68 only.
+The primary typeface is the locally hosted Accanthis ADF Std family in `fonts/`; technical labels use a system monospace stack. The repository is maintained by the owner. Deployment and maintenance changes are handled by Catte / WiFi68 only.
 
 ---
 
