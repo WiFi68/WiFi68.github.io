@@ -206,12 +206,89 @@
     }
   }
 
+
+  function initializeScrollProgress() {
+    const progress = document.createElement("div");
+    progress.className = "scroll-progress";
+    progress.setAttribute("aria-hidden", "true");
+    document.body.appendChild(progress);
+
+    let frame = null;
+    function update() {
+      frame = null;
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const amount = scrollable > 0 ? window.scrollY / scrollable : 0;
+      progress.style.transform = `scaleX(${Math.min(1, Math.max(0, amount))})`;
+    }
+    function requestUpdate() {
+      if (frame !== null) return;
+      frame = window.requestAnimationFrame(update);
+    }
+
+    window.addEventListener("scroll", requestUpdate, { passive: true });
+    window.addEventListener("resize", requestUpdate, { passive: true });
+    update();
+  }
+
+  function initializePointerEffects() {
+    const hasFinePointer = window.matchMedia && window.matchMedia("(pointer: fine)").matches;
+    if (!hasFinePointer || reducedMotion) return;
+
+    const interactivePanels = Array.from(document.querySelectorAll(
+      ".link-card, .content-section, .interest-item, .discord-rule"
+    ));
+
+    interactivePanels.forEach((panel) => {
+      panel.addEventListener("pointermove", (event) => {
+        const bounds = panel.getBoundingClientRect();
+        if (!bounds.width || !bounds.height) return;
+        const x = Math.min(1, Math.max(0, (event.clientX - bounds.left) / bounds.width));
+        const y = Math.min(1, Math.max(0, (event.clientY - bounds.top) / bounds.height));
+        panel.style.setProperty("--pointer-x", `${(x * 100).toFixed(1)}%`);
+        panel.style.setProperty("--pointer-y", `${(y * 100).toFixed(1)}%`);
+
+        if (panel.classList.contains("link-card")) {
+          panel.style.setProperty("--tilt-x", `${((x - 0.5) * 3.2).toFixed(2)}deg`);
+          panel.style.setProperty("--tilt-y", `${((0.5 - y) * 2.4).toFixed(2)}deg`);
+        }
+      }, { passive: true });
+
+      panel.addEventListener("pointerleave", () => {
+        panel.style.setProperty("--pointer-x", "50%");
+        panel.style.setProperty("--pointer-y", "50%");
+        panel.style.setProperty("--tilt-x", "0deg");
+        panel.style.setProperty("--tilt-y", "0deg");
+      }, { passive: true });
+    });
+  }
+
+  function initializeHeroPointerDepth() {
+    const hero = document.querySelector(".hero");
+    if (!hero || !window.matchMedia || !window.matchMedia("(pointer: fine)").matches || reducedMotion) return;
+
+    hero.addEventListener("pointermove", (event) => {
+      const bounds = hero.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+      const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+      hero.style.setProperty("--hero-shift-x", `${(x * 5).toFixed(1)}px`);
+      hero.style.setProperty("--hero-shift-y", `${(y * 5).toFixed(1)}px`);
+    }, { passive: true });
+
+    hero.addEventListener("pointerleave", () => {
+      hero.style.setProperty("--hero-shift-x", "0px");
+      hero.style.setProperty("--hero-shift-y", "0px");
+    }, { passive: true });
+  }
+
   function initialize() {
     applyForsakenTextEffect();
     initializeSlideshow();
     initializeRevealEffects();
     initializeContentsNavigation();
     loadRobloxAvatar();
+    initializeScrollProgress();
+    initializePointerEffects();
+    initializeHeroPointerDepth();
     document.documentElement.classList.add("js-ready");
   }
 
