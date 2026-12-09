@@ -26,6 +26,7 @@ CATTE is a personal corner of the internet for its owner's profile, interests, n
 - `script.js` contains the site's interactive behavior.
 - Image, icon, font, and other asset files support the website's appearance and functionality.
 - `LOCATION-BACKGROUNDS.txt` records notes and credits for the location imagery.
+- `games.js` refreshes the game artwork on the Portuguese and English game pages through the site's Cloudflare Worker and Roblox's official Thumbnails API. The HTML image URLs remain as fallbacks if the live lookup is unavailable.
 
 ## Ownership and permissions
 
