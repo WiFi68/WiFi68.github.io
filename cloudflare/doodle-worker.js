@@ -1,5 +1,5 @@
 /**
- * CATTE Roblox Media + Doodle Worker
+ * Dusky Roblox Media + Doodle Worker
  *
  * Existing Roblox routes (kept compatible):
  *   GET /roblox/{userId}
@@ -532,7 +532,7 @@ export default {
       }
       return jsonResponse({
         ok: true,
-        service: "CATTE Roblox Media + Doodle Worker",
+        service: "Dusky Roblox Media + Doodle Worker",
         endpoints: {
           health: "/health",
           avatar: "/roblox/{userId}",

@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  // This Worker bridges CATTE to Roblox's official Thumbnails API.
+  // This Worker bridges DUSKY to Roblox's official Thumbnails API.
   // The HTML keeps its existing thumbnail URLs as fallbacks, so the page
   // still has artwork if Roblox or the Worker is temporarily unavailable.
   const ICONS_ENDPOINT =
@@ -113,7 +113,7 @@
       batches.map(function (batch) {
         return requestBatch(batch).catch(function (error) {
           // Keep the existing HTML image as a fallback for this batch.
-          console.warn("[CATTE] Could not refresh Roblox game icons:", error);
+          console.warn("[DUSKY] Could not refresh Roblox game icons:", error);
           return new Map();
         });
       })
