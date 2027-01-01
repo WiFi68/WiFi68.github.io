@@ -1051,3 +1051,14 @@ body::after {
   .home-hero-art { animation: none !important; }
   .link-card:hover::after { transform: none; }
 }
+
+
+/* A single note should use the space like a feature article, not leave a phantom column. */
+.note-entry:only-child {
+  grid-column: 1 / -1;
+  width: min(100%, 980px);
+}
+.note-entry:only-child h2 { font-size: clamp(32px,4vw,46px); }
+@media (max-width: 700px) {
+  .note-entry:only-child { grid-column: auto; width: 100%; }
+}
