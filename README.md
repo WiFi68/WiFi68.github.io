@@ -33,7 +33,7 @@ Dusky is my personal corner of the internet, featuring my profile, interests, no
 
 - The Portuguese homepage and pages are in the repository root.
 - `en/` contains the English pages.
-- `style.css` contains the shared styles.
+- `site.css` contains the single shared monochrome design system and locally hosted font definitions.
 - `script.js` contains the site's interactive behavior.
 - Image, icon, font, and other asset files support the website's appearance and functionality.
 - `LOCATION-BACKGROUNDS.txt` records notes and credits for the location imagery.
@@ -57,7 +57,7 @@ I maintain this repository and its deployment exclusively. External maintenance 
 
 ## Visual direction
 
-Dusky is my personal website, not a fictional facility interface or a reusable template. Its visual identity uses the Indigo Velvet (`#471B71`), Deep Lilac (`#7D53AC`), Onyx (`#0F0F0F`), and near-black (`#020202`) palette. Accanthis ADF Std is the site's signature typeface. The purple conehead motif is a small visual nod to my Roblox avatar.
+Dusky is my personal website, not a fictional facility interface or a reusable template. Its visual identity is monochrome: near-black, charcoal, graphite, grey, and off-white. Accanthis ADF Std is the site's signature typeface. The conehead motif is a small visual nod to my Roblox avatar.
 
 The home page loads my current Roblox avatar through the existing Cloudflare Worker (`/roblox/3963165572`). If the lookup or image fails, the page displays the built-in purple-cone illustration instead.
 
