@@ -323,7 +323,8 @@
       { title: "Boundaries", href: "boundaries.html", keywords: "preferences interactions respect privacy" },
       { title: "Socials", href: "socials.html", keywords: "social media links internet profiles" },
       { title: "Honorable mentions", href: "honorable-mentions.html", keywords: "people projects artists appreciation" },
-      { title: "Doodle Corner", href: "doodles.html", keywords: "drawings art gallery submissions" }
+      { title: "Doodle Corner", href: "doodles.html", keywords: "drawings art gallery submissions" },
+      { title: "N i k ø's Community", href: "https://wifi68.github.io/niko-community/", keywords: "discord server community portal orientation channels rules" }
     ] : [
       { title: "Início", href: "index.html", keywords: "boas vindas introdução dusky perfil" },
       { title: "Sobre", href: "sobre.html", keywords: "perfil biografia quem sou" },
@@ -333,7 +334,8 @@
       { title: "Limites", href: "limites.html", keywords: "preferências convivência respeito privacidade" },
       { title: "Redes sociais", href: "redes.html", keywords: "redes links perfis internet" },
       { title: "Menções honrosas", href: "mencoes.html", keywords: "pessoas projetos artistas agradecimentos" },
-      { title: "Cantinho dos rabiscos", href: "doodles.html", keywords: "desenhos arte galeria envios" }
+      { title: "Cantinho dos rabiscos", href: "doodles.html", keywords: "desenhos arte galeria envios" },
+      { title: "N i k ø's Community", href: "https://wifi68.github.io/niko-community/", keywords: "discord servidor comunidade portal orientação canais regras" }
     ];
 
     if (headerTools.querySelector(".site-search-trigger")) return;
