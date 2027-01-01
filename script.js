@@ -5,52 +5,6 @@
     ? window.matchMedia("(prefers-reduced-motion: reduce)").matches
     : false;
 
-  function applyForsakenTextEffect() {
-    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
-      acceptNode(node) {
-        const parent = node.parentElement;
-        if (!parent || !/\bforsaken\b/i.test(node.nodeValue || "")) {
-          return NodeFilter.FILTER_REJECT;
-        }
-        if (parent.closest("script, style, noscript, textarea, input, select, option, code, pre, .forsaken-glitch, [data-no-forsaken-glitch]")) {
-          return NodeFilter.FILTER_REJECT;
-        }
-        return NodeFilter.FILTER_ACCEPT;
-      }
-    });
-
-    const textNodes = [];
-    let current;
-    while ((current = walker.nextNode())) textNodes.push(current);
-
-    const mentionPattern = /\bforsaken\b/gi;
-    textNodes.forEach((textNode) => {
-      const source = textNode.nodeValue;
-      const fragment = document.createDocumentFragment();
-      let lastIndex = 0;
-      let match;
-
-      mentionPattern.lastIndex = 0;
-      while ((match = mentionPattern.exec(source)) !== null) {
-        if (match.index > lastIndex) {
-          fragment.appendChild(document.createTextNode(source.slice(lastIndex, match.index)));
-        }
-
-        const mention = document.createElement("span");
-        mention.className = "forsaken-glitch";
-        mention.dataset.text = match[0];
-        mention.textContent = match[0];
-        fragment.appendChild(mention);
-        lastIndex = match.index + match[0].length;
-      }
-
-      if (lastIndex < source.length) {
-        fragment.appendChild(document.createTextNode(source.slice(lastIndex)));
-      }
-      textNode.parentNode.replaceChild(fragment, textNode);
-    });
-  }
-
   function initializeSlideshow() {
     const slides = Array.from(document.querySelectorAll(".hero-slide"));
     if (!slides.length) return;
@@ -539,7 +493,6 @@
 
 
   function initialize() {
-    applyForsakenTextEffect();
     initializeSlideshow();
     initializeRevealEffects();
     initializeContentsNavigation();
