@@ -1572,3 +1572,62 @@ a:hover { color: var(--di-ice); }
   .interest-item,
   .game-card { transition: none; }
 }
+
+
+/* Homepage fixation: use the repository's original Spectre Sky artwork. */
+.fixation-feature--forsaken {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(230px, .85fr);
+  align-items: stretch;
+  gap: 0;
+  margin: 0 0 25px;
+  overflow: hidden;
+  border: 1px solid #414141;
+  background: #111;
+}
+.fixation-feature-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  max-height: 350px;
+  object-fit: contain;
+  background: #050505;
+}
+.fixation-feature-caption {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(19px, 2.8vw, 34px);
+  border-left: 1px solid #414141;
+}
+.fixation-feature-label {
+  display: block;
+  margin-bottom: 13px;
+  color: #a5a5a5;
+  font: 9px/1.6 var(--font-ui, sans-serif);
+  letter-spacing: .16em;
+}
+.fixation-feature-caption p {
+  margin: 0;
+  color: #d4d4d4;
+  font-size: clamp(15px, 1.35vw, 18px);
+  line-height: 1.85;
+}
+.fixation-feature-caption strong { color: #fff; }
+
+@media (max-width: 680px) {
+  .fixation-feature--forsaken {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .fixation-feature-image {
+    height: auto;
+    min-height: 0;
+    max-height: 290px;
+  }
+  .fixation-feature-caption {
+    padding: 18px;
+    border-left: 0;
+    border-top: 1px solid #414141;
+  }
+}
