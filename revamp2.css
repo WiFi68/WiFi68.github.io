@@ -103,8 +103,9 @@ img { max-width: 100%; }
 /* Desktop becomes an editorial canvas with a persistent vertical masthead. */
 .site-shell {
   position: relative;
-  width: min(var(--content-width), calc(100% - var(--side-width) - 74px));
-  margin: 0 0 0 auto;
+  width: min(var(--content-width), calc(100% - var(--side-width) - 56px));
+  margin-left: calc((100% + var(--side-width) + 56px - min(var(--content-width), 100% - var(--side-width) - 56px)) / 2);
+  margin-right: auto;
   padding: 0;
   overflow: visible;
   background: transparent;
